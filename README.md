@@ -8,7 +8,7 @@ Right now I'm working on a trading strategy simulator, which should be up here s
 
 ### Projects
 
-- **[OrderBook](https://github.com/wmarcos15/OrderBook)**: an order book and matching engine in C++17, with tests and benchmarks. The README goes into what I measured and what I changed because of it.
+- **[OrderBook](https://github.com/wmarcos15/OrderBook)**: a limit order book and matching engine in C++20, with tests, and benchmarks that replay real Nasdaq and Coinbase days. On the Nasdaq NVDA day, an operation went from 109.4 ns in the first version to 18.2 ns now. The docs go into what I measured and what I changed because of it.
 
 ### Things I use
 
